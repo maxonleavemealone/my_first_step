@@ -1,0 +1,4 @@
+-- database: /Users/juuzou666/Desktop/telegram/bot.db
+
+SELECT * FROM contacts
+ORDER BY `id` ASC;
